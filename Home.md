@@ -32,6 +32,8 @@ $ ml install animate  # Install the 'animate' package from MLHUB repo
 
 ### Install a package hosted on GitHub ###
 
+Assume there is a file called `MLHUB.yaml` at the top level of the repo describing the meta data of the package.
+
 ```console
 $ ml install gjwgit/animate          # Install gjwgit/animate
 $ ml install gjwgit/animate@dev      # Install gjwgit/animate at the 'dev' branch
