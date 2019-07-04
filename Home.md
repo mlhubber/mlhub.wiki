@@ -32,11 +32,24 @@ $ ml install animate  # Install the 'animate' package from MLHUB repo
 
 ### Install a package hosted on GitHub ###
 
-Assume there is a file called `MLHUB.yaml` at the top level of the repo describing the meta data of the package.
+Assume there is a file called `MLHUB.yaml` at the top level of the repo
+describing the meta data of the package.
 
 ```console
 $ ml install gjwgit/animate          # Install gjwgit/animate
 $ ml install gjwgit/animate@dev      # Install gjwgit/animate at the 'dev' branch
 $ ml install gjwgit/animate@0001ea4  # Install gjwgit/animate at the commit '0001ea4'
 $ ml install gjwgit/animate#6        # Install gjwgit/animate from pull request #6
+$ ml install github:gjwgit/animate   # Install gjwgit/animate and explicitly specify it is from GitHub
+```
+
+### Install a package hosted on GitLab ###
+
+Now we provide similar but limited support for GitLab, but it need extra prefix
+to indicate the package is from GitLab instead of the default GitHub.
+
+```console
+$ ml install gitlab:gjwgit/animate          # Install gjwgit/animate
+$ ml install gitlab:gjwgit/animate@dev      # Install gjwgit/animate at the 'dev' branch
+$ ml install gitlab:gjwgit/animate@0001ea4  # Install gjwgit/animate at the commit '0001ea4'
 ```
