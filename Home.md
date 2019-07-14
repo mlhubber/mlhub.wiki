@@ -43,6 +43,13 @@ $ ml install gjwgit/animate#6        # Install gjwgit/animate from pull request 
 $ ml install github:gjwgit/animate   # Install gjwgit/animate and explicitly specify it is from GitHub
 ```
 
+If the `MLHUB.yaml` is not at the root directory of the repo, its path
+needs to be explicitly specified:
+
+```console
+$ ml install gjwgit/animate@0001ea4:xyz/MLHUB.yaml  # Install gjwgit/animate at the commit '0001ea4'
+```
+
 ### Install a package hosted on GitLab or Bitbucket ###
 
 Now we provide similar but limited support for GitLab, and it need extra prefix
