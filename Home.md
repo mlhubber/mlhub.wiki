@@ -59,6 +59,8 @@ to indicate the package is from GitLab or Bitbucket instead of the default GitHu
 $ ml install gitlab:gjwgit/animate          # Install gjwgit/animate from GitLab
 $ ml install gitlab:gjwgit/animate@dev      # Install gjwgit/animate at the 'dev' branch
 $ ml install gitlab:gjwgit/animate@0001ea4  # Install gjwgit/animate at the commit '0001ea4'
+$ ml install gitlab:gjwgit/animate@dev:zyx/MLHUB.yaml  # Specify MLHUB.yaml
+
 $ ml install bitbucket:gjwgit/animate          # Install gjwgit/animate from Bitbucket
 $ ml install bitbucket:gjwgit/animate@dev      # Install gjwgit/animate at the 'dev' branch
 $ ml install bitbucket:gjwgit/animate@0001ea4  # Install gjwgit/animate at the commit '0001ea4'
