@@ -43,13 +43,16 @@ $ ml install gjwgit/animate#6        # Install gjwgit/animate from pull request 
 $ ml install github:gjwgit/animate   # Install gjwgit/animate and explicitly specify it is from GitHub
 ```
 
-### Install a package hosted on GitLab ###
+### Install a package hosted on GitLab or Bitbucket ###
 
-Now we provide similar but limited support for GitLab, but it need extra prefix
-to indicate the package is from GitLab instead of the default GitHub.
+Now we provide similar but limited support for GitLab, and it need extra prefix
+to indicate the package is from GitLab or Bitbucket instead of the default GitHub.
 
 ```console
-$ ml install gitlab:gjwgit/animate          # Install gjwgit/animate
+$ ml install gitlab:gjwgit/animate          # Install gjwgit/animate from GitLab
 $ ml install gitlab:gjwgit/animate@dev      # Install gjwgit/animate at the 'dev' branch
 $ ml install gitlab:gjwgit/animate@0001ea4  # Install gjwgit/animate at the commit '0001ea4'
+$ ml install bitbucket:gjwgit/animate          # Install gjwgit/animate from Bitbucket
+$ ml install bitbucket:gjwgit/animate@dev      # Install gjwgit/animate at the 'dev' branch
+$ ml install bitbucket:gjwgit/animate@0001ea4  # Install gjwgit/animate at the commit '0001ea4'
 ```
